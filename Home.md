@@ -1,4 +1,4 @@
-Welcome to the OUAF_DOCS wiki!
+# Welcome to the OUAF_DOCS wiki!
 
 Created this wiki to document my progress on understanding the OAUF framework.
 
